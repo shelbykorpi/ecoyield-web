@@ -70,7 +70,10 @@ export default function Navbar() {
 
   const navItems = [
     { text: "PLATFORM", href: "/platform" },
+    { text: "USE CASES", href: "/use-cases" },
+    { text: "SECURITY", href: "/security" },
     { text: "PILOT", href: "/pilot" },
+    { text: "BLOG", href: "/blog" },
     { text: "ABOUT", href: "/about" },
     { text: "CONTACT", href: "/contact", isContact: true },
   ];

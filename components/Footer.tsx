@@ -29,7 +29,9 @@ export default function Footer() {
               </h4>
               <ul className="space-y-2 text-sm text-white/60">
                 <li><Link href="/platform" className="hover:text-eco-300 transition-colors">Platform</Link></li>
-                <li><Link href="/pilot" className="hover:text-eco-300 transition-colors">Pilot Program</Link></li>
+                <li><Link href="/use-cases" className="hover:text-eco-300 transition-colors">Use cases</Link></li>
+                <li><Link href="/security" className="hover:text-eco-300 transition-colors">Security</Link></li>
+                <li><Link href="/pilot" className="hover:text-eco-300 transition-colors">Pilot program</Link></li>
               </ul>
             </div>
             <div>
@@ -38,6 +40,7 @@ export default function Footer() {
               </h4>
               <ul className="space-y-2 text-sm text-white/60">
                 <li><Link href="/about" className="hover:text-eco-300 transition-colors">About</Link></li>
+                <li><Link href="/blog" className="hover:text-eco-300 transition-colors">Blog</Link></li>
                 <li><Link href="/contact" className="hover:text-eco-300 transition-colors">Contact</Link></li>
               </ul>
             </div>
