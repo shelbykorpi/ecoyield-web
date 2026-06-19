@@ -51,20 +51,20 @@ const principles = [
 
 export default function SecurityPage() {
   return (
-    <main className="relative bg-black">
+    <main className="relative bg-brand-navy">
       <Navbar />
 
       <section className="pt-32 pb-12">
         <div className="container mx-auto px-4 max-w-4xl text-center">
-          <span className="inline-block px-4 py-1.5 rounded-full bg-eco-500/10 text-eco-300 text-sm mb-6 border border-eco-500/20">
+          <span className="inline-block px-4 py-1.5 rounded-full bg-brand-sage/10 text-brand-sage text-sm mb-6 border border-brand-sage/20">
             Security & Compliance
           </span>
           <h1 className="text-4xl md:text-6xl font-bold mb-6">
-            <span className="bg-clip-text text-transparent bg-gradient-to-r from-eco-300 to-eco-500">
+            <span className="bg-clip-text text-transparent bg-gradient-to-r from-brand-sage to-brand-blue">
               Trust the data, prove the data
             </span>
           </h1>
-          <p className="text-white/60 text-lg md:text-xl max-w-3xl mx-auto leading-relaxed">
+          <p className="text-brand-cream/60 text-lg md:text-xl max-w-3xl mx-auto leading-relaxed">
             EcoYield is built to pass an audit. Edge-first storage, end-to-end
             encryption, and blockchain-anchored records mean inspectors,
             certifiers, and regulators get cryptographic proof — not a
@@ -79,48 +79,48 @@ export default function SecurityPage() {
             {principles.map((p) => (
               <div
                 key={p.title}
-                className="p-6 rounded-xl bg-gradient-to-b from-eco-900/15 to-transparent border border-eco-900/40 hover:border-eco-500/40 transition-colors"
+                className="p-6 rounded-xl bg-gradient-to-b from-brand-charcoal/15 to-transparent border border-brand-charcoal/40 hover:border-brand-sage/40 transition-colors"
               >
-                <div className="mb-4 p-3 inline-block rounded-lg bg-eco-500/10">
-                  <p.icon className="w-6 h-6 text-eco-400" strokeWidth={1.5} />
+                <div className="mb-4 p-3 inline-block rounded-lg bg-brand-sage/10">
+                  <p.icon className="w-6 h-6 text-brand-sage" strokeWidth={1.5} />
                 </div>
-                <h3 className="text-lg font-semibold text-white mb-2">{p.title}</h3>
-                <p className="text-white/55 text-sm leading-relaxed">{p.body}</p>
+                <h3 className="text-lg font-semibold text-brand-cream mb-2">{p.title}</h3>
+                <p className="text-brand-cream/55 text-sm leading-relaxed">{p.body}</p>
               </div>
             ))}
           </div>
         </div>
       </section>
 
-      <section className="py-20 bg-black/95 border-y border-eco-900/40">
+      <section className="py-20 bg-brand-navy/95 border-y border-brand-charcoal/40">
         <div className="container mx-auto px-4 max-w-4xl">
-          <h2 className="text-3xl md:text-4xl font-bold mb-8 text-white">
-            <span className="bg-clip-text text-transparent bg-gradient-to-r from-eco-300 to-eco-500">
+          <h2 className="text-3xl md:text-4xl font-bold mb-8 text-brand-cream">
+            <span className="bg-clip-text text-transparent bg-gradient-to-r from-brand-sage to-brand-blue">
               Why Polygon PoS, not a private chain?
             </span>
           </h2>
-          <div className="space-y-4 text-white/70 leading-relaxed">
+          <div className="space-y-4 text-brand-cream/70 leading-relaxed">
             <p>
               We evaluated four chains for the audit-trail layer: Hyperledger
               Fabric (private, permissioned), Polygon PoS, Ethereum mainnet, and
               an Avalanche subnet. Polygon won on three axes:
             </p>
-            <ul className="space-y-3 pl-6 list-disc marker:text-eco-400">
+            <ul className="space-y-3 pl-6 list-disc marker:text-brand-sage">
               <li>
-                <strong className="text-white">Cost:</strong> ~$0.01 per
+                <strong className="text-brand-cream">Cost:</strong> ~$0.01 per
                 transaction. We log roughly 11,500 events per day across an
                 eight-barn pilot. That&apos;s $115/day at scale — economically
                 sustainable; private chains would either need self-hosted
                 infrastructure or shared validator costs that defeat the purpose.
               </li>
               <li>
-                <strong className="text-white">Public verifiability:</strong>{" "}
+                <strong className="text-brand-cream">Public verifiability:</strong>{" "}
                 Regulators, certifiers, and investors can independently verify
                 an audit trail without us providing access. With a private
                 chain, &quot;trust me bro&quot; is the only option.
               </li>
               <li>
-                <strong className="text-white">EVM compatibility:</strong>{" "}
+                <strong className="text-brand-cream">EVM compatibility:</strong>{" "}
                 Solidity contracts, web3.py tooling, off-the-shelf wallets and
                 explorers. We don&apos;t build infrastructure that isn&apos;t
                 farm-specific.

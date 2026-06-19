@@ -26,7 +26,7 @@ export default function AdminBlogIndex() {
         </div>
         <Link
           href="/admin/blog/new"
-          className="inline-flex items-center gap-2 px-4 py-2 rounded-md bg-eco-600 text-white hover:bg-eco-500 transition-colors text-sm font-medium"
+          className="inline-flex items-center gap-2 px-4 py-2 rounded-md bg-brand-blue text-brand-cream hover:bg-brand-sage transition-colors text-sm font-medium"
         >
           <Plus size={16} /> New post
         </Link>
@@ -38,7 +38,7 @@ export default function AdminBlogIndex() {
         </div>
       ) : posts.length === 0 ? (
         <div className="text-zinc-500 text-sm p-8 text-center bg-zinc-900/50 border border-zinc-800 rounded-lg">
-          No posts yet. <Link href="/admin/blog/new" className="text-eco-400 hover:text-eco-300">Write one?</Link>
+          No posts yet. <Link href="/admin/blog/new" className="text-brand-sage hover:text-brand-blue">Write one?</Link>
         </div>
       ) : (
         <div className="bg-zinc-900 border border-zinc-800 rounded-lg overflow-hidden">
@@ -62,7 +62,7 @@ export default function AdminBlogIndex() {
                     <span
                       className={`text-xs px-2 py-0.5 rounded-full ${
                         p.status === "published"
-                          ? "bg-eco-600/20 text-eco-300"
+                          ? "bg-brand-blue/20 text-brand-sage"
                           : "bg-zinc-800 text-zinc-400"
                       }`}
                     >
@@ -72,7 +72,7 @@ export default function AdminBlogIndex() {
                   <td className="px-4 py-3 text-right">
                     <Link
                       href={`/admin/blog/${p.id}`}
-                      className="inline-flex items-center gap-1.5 text-eco-400 hover:text-eco-300 text-xs"
+                      className="inline-flex items-center gap-1.5 text-brand-sage hover:text-brand-blue text-xs"
                     >
                       <Pencil size={12} /> Edit
                     </Link>

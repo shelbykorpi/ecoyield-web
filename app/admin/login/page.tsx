@@ -34,16 +34,16 @@ export default function AdminLoginPage() {
   };
 
   const inputCls =
-    "w-full p-3 rounded-md bg-zinc-900 border border-zinc-800 text-white placeholder:text-zinc-500 focus:outline-none focus:border-eco-500/60 focus:ring-1 focus:ring-eco-500/40 transition-all";
+    "w-full p-3 rounded-md bg-zinc-900 border border-zinc-800 text-white placeholder:text-zinc-500 focus:outline-none focus:border-brand-sage/60 focus:ring-1 focus:ring-brand-sage/40 transition-all";
 
   return (
     <div className="min-h-screen bg-zinc-950 flex items-center justify-center px-4">
       <div className="w-full max-w-md">
         <div className="text-center mb-8">
-          <div className="inline-flex items-center justify-center w-12 h-12 rounded-full bg-eco-600/20 text-eco-400 mb-4">
+          <div className="inline-flex items-center justify-center w-12 h-12 rounded-full bg-brand-blue/20 text-brand-sage mb-4">
             <Lock size={20} />
           </div>
-          <h1 className="text-2xl font-bold text-eco-400">
+          <h1 className="text-2xl font-bold text-brand-sage">
             EcoYield<span className="text-white/80">.ai</span>
           </h1>
           <p className="text-sm text-zinc-500 mt-1">Admin sign-in</p>
@@ -90,7 +90,7 @@ export default function AdminLoginPage() {
           <button
             type="submit"
             disabled={submitting}
-            className="w-full py-3 px-4 rounded-md bg-eco-600 text-white hover:bg-eco-500 transition-colors flex items-center justify-center gap-2 disabled:opacity-60 disabled:cursor-not-allowed font-medium"
+            className="w-full py-3 px-4 rounded-md bg-brand-blue text-brand-cream hover:bg-brand-sage transition-colors flex items-center justify-center gap-2 disabled:opacity-60 disabled:cursor-not-allowed font-medium"
           >
             {submitting ? <Loader2 className="w-4 h-4 animate-spin" /> : "Sign in"}
           </button>

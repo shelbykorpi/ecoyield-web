@@ -62,7 +62,7 @@ export default function ContactForm({
   };
 
   const inputCls =
-    "w-full p-4 rounded-lg bg-black/50 border border-eco-900/50 text-white placeholder:text-white/40 focus:outline-none focus:border-eco-500/60 focus:ring-1 focus:ring-eco-500/40 transition-all";
+    "w-full p-4 rounded-lg bg-brand-charcoal/50 border border-brand-charcoal/50 text-brand-cream placeholder:text-brand-cream/40 focus:outline-none focus:border-brand-sage/60 focus:ring-1 focus:ring-brand-sage/40 transition-all";
 
   return (
     <form onSubmit={onSubmit} className="space-y-5">
@@ -70,7 +70,7 @@ export default function ContactForm({
         <div
           className={`p-4 rounded-lg flex items-start gap-3 animate-fadeIn ${
             status.ok
-              ? "bg-eco-900/30 border border-eco-500/40 text-eco-200"
+              ? "bg-brand-charcoal/30 border border-brand-sage/40 text-brand-cream"
               : "bg-red-900/20 border border-red-500/30 text-red-200"
           }`}
         >
@@ -159,7 +159,7 @@ export default function ContactForm({
       <button
         type="submit"
         disabled={submitting}
-        className="w-full py-4 px-8 rounded-lg bg-eco-600 text-white hover:bg-eco-500 transition-colors flex items-center justify-center gap-2 disabled:opacity-60 disabled:cursor-not-allowed font-medium tracking-wide"
+        className="w-full py-4 px-8 rounded-lg bg-brand-blue text-brand-cream hover:bg-brand-sage transition-colors flex items-center justify-center gap-2 disabled:opacity-60 disabled:cursor-not-allowed font-medium tracking-wide"
       >
         {submitting ? (
           <>

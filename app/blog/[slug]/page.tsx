@@ -41,26 +41,26 @@ export default async function BlogPostPage({
   const html = post.content_md ? marked.parse(post.content_md) : "";
 
   return (
-    <main className="relative bg-black">
+    <main className="relative bg-brand-navy">
       <Navbar />
 
       <article className="pt-32 pb-24">
         <div className="container mx-auto px-4 max-w-3xl">
           <Link
             href="/blog"
-            className="inline-flex items-center gap-1.5 text-eco-400/70 hover:text-eco-400 text-sm mb-8"
+            className="inline-flex items-center gap-1.5 text-brand-sage/70 hover:text-brand-sage text-sm mb-8"
           >
             <ArrowLeft size={14} /> All posts
           </Link>
 
-          <div className="text-xs text-eco-400/80 mb-3 tracking-widest uppercase">
+          <div className="text-xs text-brand-sage/80 mb-3 tracking-widest uppercase">
             {post.date}
           </div>
-          <h1 className="text-3xl md:text-5xl font-bold mb-4 text-white">
+          <h1 className="text-3xl md:text-5xl font-bold mb-4 text-brand-cream">
             {post.title}
           </h1>
           {post.subtitle && (
-            <p className="text-xl text-white/60 mb-10 leading-relaxed">
+            <p className="text-xl text-brand-cream/60 mb-10 leading-relaxed">
               {post.subtitle}
             </p>
           )}
@@ -69,17 +69,17 @@ export default async function BlogPostPage({
             <img
               src={post.cover_image}
               alt={post.title}
-              className="w-full rounded-xl border border-eco-900/40 mb-10"
+              className="w-full rounded-xl border border-brand-charcoal/40 mb-10"
             />
           )}
 
           <div
-            className="prose prose-invert prose-eco max-w-none
-                       prose-headings:text-eco-300 prose-headings:font-semibold
-                       prose-a:text-eco-400 hover:prose-a:text-eco-300
-                       prose-strong:text-white prose-code:text-eco-300
-                       prose-blockquote:border-eco-500/40 prose-blockquote:text-white/70
-                       text-white/75 leading-relaxed"
+            className="prose prose-invert max-w-none
+                       prose-headings:text-brand-sage prose-headings:font-semibold
+                       prose-a:text-brand-sage hover:prose-a:text-brand-blue
+                       prose-strong:text-brand-cream prose-code:text-brand-sage
+                       prose-blockquote:border-brand-sage/40 prose-blockquote:text-brand-cream/70
+                       text-brand-cream/75 leading-relaxed"
             dangerouslySetInnerHTML={{ __html: html as string }}
           />
         </div>

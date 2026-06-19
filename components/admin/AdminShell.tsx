@@ -58,7 +58,7 @@ export default function AdminShell({ children }: { children: React.ReactNode }) 
   if (loading || !admin) {
     return (
       <div className="min-h-screen bg-zinc-950 flex items-center justify-center text-zinc-300">
-        <Loader2 className="w-8 h-8 animate-spin text-eco-400" />
+        <Loader2 className="w-8 h-8 animate-spin text-brand-sage" />
       </div>
     );
   }
@@ -68,7 +68,7 @@ export default function AdminShell({ children }: { children: React.ReactNode }) 
       <aside className="w-64 bg-zinc-900 border-r border-zinc-800 flex flex-col">
         <div className="p-5 border-b border-zinc-800">
           <Link href="/admin" className="block">
-            <h1 className="text-lg font-bold text-eco-400 tracking-wide">
+            <h1 className="text-lg font-bold text-brand-sage tracking-wide">
               EcoYield<span className="text-white/80">.ai</span>
             </h1>
             <p className="text-xs text-zinc-500 mt-0.5">Admin</p>
@@ -88,7 +88,7 @@ export default function AdminShell({ children }: { children: React.ReactNode }) 
                     href={item.path}
                     className={`flex items-center gap-3 px-3 py-2 rounded-md text-sm transition-colors ${
                       active
-                        ? "bg-eco-600/20 text-eco-300"
+                        ? "bg-brand-blue/20 text-brand-sage"
                         : "text-zinc-400 hover:text-zinc-100 hover:bg-zinc-800"
                     }`}
                   >
@@ -103,7 +103,7 @@ export default function AdminShell({ children }: { children: React.ReactNode }) 
 
         <div className="p-3 border-t border-zinc-800">
           <div className="flex items-center gap-3 mb-3 px-2">
-            <div className="w-8 h-8 rounded-full bg-eco-600 text-white flex items-center justify-center text-sm font-medium">
+            <div className="w-8 h-8 rounded-full bg-brand-blue text-brand-cream flex items-center justify-center text-sm font-medium">
               {admin.username.charAt(0).toUpperCase()}
             </div>
             <div className="flex-1 min-w-0">

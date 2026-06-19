@@ -60,20 +60,20 @@ const operationTypes = [
 
 export default function PlatformPage() {
   return (
-    <main className="relative bg-black">
+    <main className="relative bg-brand-navy">
       <Navbar />
 
       <section className="pt-32 pb-20">
         <div className="container mx-auto px-4 max-w-5xl text-center">
-          <span className="inline-block px-4 py-1.5 rounded-full bg-eco-500/10 text-eco-300 text-sm mb-6 border border-eco-500/20">
+          <span className="inline-block px-4 py-1.5 rounded-full bg-brand-sage/10 text-brand-sage text-sm mb-6 border border-brand-sage/20">
             The Platform
           </span>
           <h1 className="text-4xl md:text-6xl font-bold mb-6">
-            <span className="bg-clip-text text-transparent bg-gradient-to-r from-eco-300 to-eco-500">
+            <span className="bg-clip-text text-transparent bg-gradient-to-r from-brand-sage to-brand-blue">
               A smart farm operating system for poultry
             </span>
           </h1>
-          <p className="text-white/60 text-lg md:text-xl max-w-3xl mx-auto leading-relaxed">
+          <p className="text-brand-cream/60 text-lg md:text-xl max-w-3xl mx-auto leading-relaxed">
             EcoYield.ai unifies sensing, prediction, control, and verification
             into one system. Built to manage and optimize large-scale poultry
             operations in real time.
@@ -83,15 +83,15 @@ export default function PlatformPage() {
 
       <PillarsSection />
 
-      <section className="py-24 bg-black/95">
+      <section className="py-24 bg-brand-navy/95">
         <div className="container mx-auto px-4 max-w-6xl">
           <div className="text-center mb-16">
             <h2 className="text-3xl md:text-5xl font-bold mb-4">
-              <span className="bg-clip-text text-transparent bg-gradient-to-r from-eco-300 to-eco-500">
+              <span className="bg-clip-text text-transparent bg-gradient-to-r from-brand-sage to-brand-blue">
                 Core platform capabilities
               </span>
             </h2>
-            <p className="text-white/60 text-lg max-w-2xl mx-auto">
+            <p className="text-brand-cream/60 text-lg max-w-2xl mx-auto">
               The infrastructure layer for autonomous farm operations.
             </p>
           </div>
@@ -100,13 +100,13 @@ export default function PlatformPage() {
             {capabilities.map((c) => (
               <div
                 key={c.title}
-                className="group p-6 rounded-xl bg-gradient-to-b from-eco-900/15 to-transparent border border-eco-900/40 hover:border-eco-500/40 transition-all duration-300"
+                className="group p-6 rounded-xl bg-gradient-to-b from-brand-charcoal/15 to-transparent border border-brand-charcoal/40 hover:border-brand-sage/40 transition-all duration-300"
               >
-                <div className="mb-4 p-3 inline-block rounded-lg bg-eco-500/10 group-hover:bg-eco-500/20 transition-colors">
-                  <c.icon className="w-6 h-6 text-eco-400" strokeWidth={1.5} />
+                <div className="mb-4 p-3 inline-block rounded-lg bg-brand-sage/10 group-hover:bg-brand-sage/20 transition-colors">
+                  <c.icon className="w-6 h-6 text-brand-sage" strokeWidth={1.5} />
                 </div>
-                <h3 className="text-lg font-semibold text-white mb-2">{c.title}</h3>
-                <p className="text-white/55 text-sm leading-relaxed">{c.description}</p>
+                <h3 className="text-lg font-semibold text-brand-cream mb-2">{c.title}</h3>
+                <p className="text-brand-cream/55 text-sm leading-relaxed">{c.description}</p>
               </div>
             ))}
           </div>
@@ -116,7 +116,7 @@ export default function PlatformPage() {
       <section className="py-24">
         <div className="container mx-auto px-4 max-w-4xl">
           <h2 className="text-3xl md:text-4xl font-bold mb-8 text-center">
-            <span className="bg-clip-text text-transparent bg-gradient-to-r from-eco-300 to-eco-500">
+            <span className="bg-clip-text text-transparent bg-gradient-to-r from-brand-sage to-brand-blue">
               Designed for operations at scale
             </span>
           </h2>
@@ -124,7 +124,7 @@ export default function PlatformPage() {
             {operationTypes.map((op) => (
               <div
                 key={op}
-                className="p-5 rounded-lg bg-eco-900/20 border border-eco-900/50 text-white/80"
+                className="p-5 rounded-lg bg-brand-charcoal/20 border border-brand-charcoal/50 text-brand-cream/80"
               >
                 {op}
               </div>

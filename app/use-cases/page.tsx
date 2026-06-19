@@ -59,20 +59,20 @@ const segments = [
 
 export default function UseCasesPage() {
   return (
-    <main className="relative bg-black">
+    <main className="relative bg-brand-navy">
       <Navbar />
 
       <section className="pt-32 pb-12">
         <div className="container mx-auto px-4 max-w-4xl text-center">
-          <span className="inline-block px-4 py-1.5 rounded-full bg-eco-500/10 text-eco-300 text-sm mb-6 border border-eco-500/20">
+          <span className="inline-block px-4 py-1.5 rounded-full bg-brand-sage/10 text-brand-sage text-sm mb-6 border border-brand-sage/20">
             Use Cases
           </span>
           <h1 className="text-4xl md:text-6xl font-bold mb-6">
-            <span className="bg-clip-text text-transparent bg-gradient-to-r from-eco-300 to-eco-500">
+            <span className="bg-clip-text text-transparent bg-gradient-to-r from-brand-sage to-brand-blue">
               Built for the operators we work with
             </span>
           </h1>
-          <p className="text-white/60 text-lg md:text-xl max-w-3xl mx-auto leading-relaxed">
+          <p className="text-brand-cream/60 text-lg md:text-xl max-w-3xl mx-auto leading-relaxed">
             Whatever your housing model — cage-free, organic, conventional, or
             multi-site enterprise — EcoYield deploys against your existing
             infrastructure and starts generating value within 30 days.
@@ -86,17 +86,17 @@ export default function UseCasesPage() {
             {segments.map((s) => (
               <div
                 key={s.name}
-                className="p-6 md:p-8 rounded-xl bg-gradient-to-b from-eco-900/20 to-transparent border border-eco-900/40 hover:border-eco-500/40 transition-colors"
+                className="p-6 md:p-8 rounded-xl bg-gradient-to-b from-brand-charcoal/20 to-transparent border border-brand-charcoal/40 hover:border-brand-sage/40 transition-colors"
               >
-                <div className="mb-4 p-3 inline-block rounded-lg bg-eco-500/10">
-                  <s.icon className="w-6 h-6 text-eco-400" strokeWidth={1.5} />
+                <div className="mb-4 p-3 inline-block rounded-lg bg-brand-sage/10">
+                  <s.icon className="w-6 h-6 text-brand-sage" strokeWidth={1.5} />
                 </div>
-                <h2 className="text-xl md:text-2xl font-semibold text-white mb-3">{s.name}</h2>
-                <p className="text-white/65 mb-5 leading-relaxed">{s.summary}</p>
+                <h2 className="text-xl md:text-2xl font-semibold text-brand-cream mb-3">{s.name}</h2>
+                <p className="text-brand-cream/65 mb-5 leading-relaxed">{s.summary}</p>
                 <ul className="space-y-2">
                   {s.wins.map((w) => (
-                    <li key={w} className="flex items-start gap-2 text-sm text-white/55">
-                      <span className="text-eco-400 mt-1.5 w-1.5 h-1.5 rounded-full bg-eco-400 flex-shrink-0" />
+                    <li key={w} className="flex items-start gap-2 text-sm text-brand-cream/55">
+                      <span className="text-brand-sage mt-1.5 w-1.5 h-1.5 rounded-full bg-brand-sage flex-shrink-0" />
                       <span>{w}</span>
                     </li>
                   ))}
@@ -107,7 +107,7 @@ export default function UseCasesPage() {
         </div>
       </section>
 
-      <section className="py-20 bg-black/95 border-y border-eco-900/40">
+      <section className="py-20 bg-brand-navy/95 border-y border-brand-charcoal/40">
         <div className="container mx-auto px-4 max-w-4xl">
           <div className="flex items-start gap-4 mb-6">
             <div className="p-3 rounded-lg bg-amber-500/10 flex-shrink-0">
@@ -117,31 +117,31 @@ export default function UseCasesPage() {
               <p className="text-amber-300 text-sm font-semibold tracking-widest uppercase mb-2">
                 Pilot Story — March 2026
               </p>
-              <h2 className="text-2xl md:text-4xl font-bold text-white mb-4">
-                Pre-symptomatic detection at <span className="text-eco-400">+3.88σ</span>
+              <h2 className="text-2xl md:text-4xl font-bold text-brand-cream mb-4">
+                Pre-symptomatic detection at <span className="text-brand-sage">+3.88σ</span>
               </h2>
             </div>
           </div>
 
-          <div className="space-y-5 text-white/70 leading-relaxed pl-0 md:pl-16">
+          <div className="space-y-5 text-brand-cream/70 leading-relaxed pl-0 md:pl-16">
             <p>
               At our pilot operator&apos;s 1M-bird Iowa layer-hen facility, two
               barns flagged on the same morning. Both went undetected by their
               legacy reactive-alert system.
             </p>
             <p>
-              <strong className="text-white">Barn 2</strong> — a Dekalb White
+              <strong className="text-brand-cream">Barn 2</strong> — a Dekalb White
               flock at week 83 — hit weekly mortality of 0.51% across three
               consecutive monitoring loops. Above baseline. Our LangGraph
               continuous-monitoring layer caught it.
             </p>
             <p>
-              <strong className="text-white">Barn 3</strong> was the bigger
+              <strong className="text-brand-cream">Barn 3</strong> was the bigger
               find. Lohmann Selected Leghorn flock, week 29. Mortality came in
-              at <strong className="text-white">0.198%</strong> — a number any
+              at <strong className="text-brand-cream">0.198%</strong> — a number any
               fixed-threshold system would ignore. But the LSL week-29 baseline
               is 0.079% with σ=0.031, putting that reading at{" "}
-              <strong className="text-eco-400">+3.88 standard deviations</strong>{" "}
+              <strong className="text-brand-sage">+3.88 standard deviations</strong>{" "}
               above breed-and-age-specific baseline.
             </p>
             <p>
@@ -150,7 +150,7 @@ export default function UseCasesPage() {
               this early, before production had even dropped — that&apos;s where
               EcoYield&apos;s entire value thesis lives.
             </p>
-            <p className="pt-2 text-eco-300">
+            <p className="pt-2 text-brand-sage">
               The recommendation hit the operator&apos;s phone before he had his
               first cup of coffee.
             </p>

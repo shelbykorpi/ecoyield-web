@@ -73,7 +73,7 @@ export default function PostEditor({ initial, postId }: Props) {
   };
 
   const inputCls =
-    "w-full p-3 rounded-md bg-zinc-900 border border-zinc-800 text-white placeholder:text-zinc-500 focus:outline-none focus:border-eco-500/60 focus:ring-1 focus:ring-eco-500/40 transition-all";
+    "w-full p-3 rounded-md bg-zinc-900 border border-zinc-800 text-white placeholder:text-zinc-500 focus:outline-none focus:border-brand-sage/60 focus:ring-1 focus:ring-brand-sage/40 transition-all";
 
   return (
     <div className="space-y-5">
@@ -81,7 +81,7 @@ export default function PostEditor({ initial, postId }: Props) {
         <div
           className={`p-3 rounded-md text-sm border ${
             msg.ok
-              ? "bg-eco-900/30 border-eco-700/50 text-eco-200"
+              ? "bg-brand-charcoal/30 border-brand-sage/50 text-brand-cream"
               : "bg-red-900/30 border-red-700/50 text-red-200"
           }`}
         >
@@ -172,7 +172,7 @@ export default function PostEditor({ initial, postId }: Props) {
           <button
             onClick={save}
             disabled={saving || !title}
-            className="inline-flex items-center gap-2 px-4 py-2 rounded-md bg-eco-600 text-white hover:bg-eco-500 transition-colors text-sm font-medium disabled:opacity-50"
+            className="inline-flex items-center gap-2 px-4 py-2 rounded-md bg-brand-blue text-brand-cream hover:bg-brand-sage transition-colors text-sm font-medium disabled:opacity-50"
           >
             {saving ? <Loader2 className="w-4 h-4 animate-spin" /> : <Save size={14} />}
             {postId ? "Save changes" : "Create post"}

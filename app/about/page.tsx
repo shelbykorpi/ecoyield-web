@@ -11,18 +11,18 @@ export const metadata: Metadata = {
 
 export default function AboutPage() {
   return (
-    <main className="relative bg-black">
+    <main className="relative bg-brand-navy">
       <Navbar />
 
       <section className="pt-32 pb-20">
         <div className="container mx-auto px-4 max-w-4xl">
           <h1 className="text-4xl md:text-6xl font-bold mb-8">
-            <span className="bg-clip-text text-transparent bg-gradient-to-r from-eco-300 to-eco-500">
+            <span className="bg-clip-text text-transparent bg-gradient-to-r from-brand-sage to-brand-blue">
               We&apos;re building the operating system for poultry.
             </span>
           </h1>
 
-          <div className="space-y-8 text-white/70 text-lg leading-relaxed">
+          <div className="space-y-8 text-brand-cream/70 text-lg leading-relaxed">
             <p>
               Large-scale poultry is one of the most data-rich industries in
               agriculture — and one of the least automated. Operators face rising
@@ -36,7 +36,7 @@ export default function AboutPage() {
               autonomous, efficient, and compliant by default.
             </p>
 
-            <h2 className="text-2xl md:text-3xl font-bold text-eco-300 pt-4">
+            <h2 className="text-2xl md:text-3xl font-bold text-brand-sage pt-4">
               Our mission
             </h2>
             <p>
@@ -45,7 +45,7 @@ export default function AboutPage() {
               intervention.
             </p>
 
-            <h2 className="text-2xl md:text-3xl font-bold text-eco-300 pt-4">
+            <h2 className="text-2xl md:text-3xl font-bold text-brand-sage pt-4">
               What we build
             </h2>
             <p>
@@ -55,7 +55,7 @@ export default function AboutPage() {
               continuous loop, not three disconnected products.
             </p>
 
-            <h2 className="text-2xl md:text-3xl font-bold text-eco-300 pt-4">
+            <h2 className="text-2xl md:text-3xl font-bold text-brand-sage pt-4">
               Looking ahead
             </h2>
             <p>

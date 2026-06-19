@@ -35,16 +35,16 @@ export default function StatsSection() {
   const { ref, inView } = useInView({ triggerOnce: true, threshold: 0.3 });
 
   return (
-    <section ref={ref} className="relative w-full py-20 bg-black border-y border-eco-900/40">
+    <section ref={ref} className="relative w-full py-20 bg-brand-navy border-y border-brand-charcoal/40">
       <div className="container mx-auto px-4">
         <div className="text-center mb-12 max-w-2xl mx-auto">
-          <p className="text-eco-300/80 text-sm tracking-widest font-medium uppercase mb-2">
+          <p className="text-brand-sage/80 text-sm tracking-widest font-medium uppercase mb-2">
             Pilot Performance
           </p>
-          <h2 className="text-2xl md:text-3xl font-bold text-white">
+          <h2 className="text-2xl md:text-3xl font-bold text-brand-cream">
             Real numbers from a live deployment
           </h2>
-          <p className="text-white/50 mt-2 text-sm">
+          <p className="text-brand-cream/50 mt-2 text-sm">
             One operator. Eight barns. One million layer hens. Live since March 2026.
           </p>
         </div>
@@ -58,7 +58,7 @@ export default function StatsSection() {
               transition={{ duration: 0.5, delay: i * 0.1 }}
               className="text-center"
             >
-              <div className="text-4xl md:text-5xl font-bold text-eco-400 mb-2 tabular-nums">
+              <div className="text-4xl md:text-5xl font-bold text-brand-sage mb-2 tabular-nums">
                 {s.prefix}
                 {inView ? (
                   <CountUp end={s.value} decimals={s.decimals ?? 0} duration={2} />
@@ -67,7 +67,7 @@ export default function StatsSection() {
                 )}
                 {s.suffix}
               </div>
-              <div className="text-white/50 text-sm md:text-base px-2">{s.label}</div>
+              <div className="text-brand-cream/50 text-sm md:text-base px-2">{s.label}</div>
             </motion.div>
           ))}
         </div>

@@ -49,7 +49,7 @@ export default function SubmissionsPage() {
                 key={s.id}
                 className={`p-5 rounded-lg border transition-colors ${
                   unread
-                    ? "bg-eco-900/10 border-eco-500/30"
+                    ? "bg-brand-charcoal/10 border-brand-sage/30"
                     : "bg-zinc-900 border-zinc-800"
                 }`}
               >
@@ -57,7 +57,7 @@ export default function SubmissionsPage() {
                   <div>
                     <div className="flex items-center gap-2 mb-1">
                       {unread ? (
-                        <Mail className="w-4 h-4 text-eco-400" />
+                        <Mail className="w-4 h-4 text-brand-sage" />
                       ) : (
                         <MailOpen className="w-4 h-4 text-zinc-600" />
                       )}
@@ -65,7 +65,7 @@ export default function SubmissionsPage() {
                       <span
                         className={`text-xs px-2 py-0.5 rounded-full ${
                           s.variant === "pilot"
-                            ? "bg-eco-600/20 text-eco-300"
+                            ? "bg-brand-blue/20 text-brand-sage"
                             : "bg-zinc-800 text-zinc-400"
                         }`}
                       >
@@ -74,7 +74,7 @@ export default function SubmissionsPage() {
                     </div>
                     <a
                       href={`mailto:${s.email}`}
-                      className="text-sm text-eco-400 hover:text-eco-300"
+                      className="text-sm text-brand-sage hover:text-brand-blue"
                     >
                       {s.email}
                     </a>

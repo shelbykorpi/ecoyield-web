@@ -34,13 +34,13 @@ export default function AdminOverviewPage() {
         <div className="grid grid-cols-1 md:grid-cols-2 gap-4">
           <Link
             href="/admin/blog"
-            className="group p-5 rounded-lg bg-zinc-900 border border-zinc-800 hover:border-eco-500/40 transition-colors"
+            className="group p-5 rounded-lg bg-zinc-900 border border-zinc-800 hover:border-brand-sage/40 transition-colors"
           >
             <div className="flex items-start justify-between mb-3">
-              <div className="p-2 rounded-md bg-eco-600/20">
-                <FileText className="w-5 h-5 text-eco-400" />
+              <div className="p-2 rounded-md bg-brand-blue/20">
+                <FileText className="w-5 h-5 text-brand-sage" />
               </div>
-              <ArrowRight className="w-4 h-4 text-zinc-600 group-hover:text-eco-400 transition-colors" />
+              <ArrowRight className="w-4 h-4 text-zinc-600 group-hover:text-brand-sage transition-colors" />
             </div>
             <div className="text-3xl font-bold text-white mb-1">
               {counts.publishedPosts}
@@ -53,13 +53,13 @@ export default function AdminOverviewPage() {
 
           <Link
             href="/admin/submissions"
-            className="group p-5 rounded-lg bg-zinc-900 border border-zinc-800 hover:border-eco-500/40 transition-colors"
+            className="group p-5 rounded-lg bg-zinc-900 border border-zinc-800 hover:border-brand-sage/40 transition-colors"
           >
             <div className="flex items-start justify-between mb-3">
-              <div className="p-2 rounded-md bg-eco-600/20">
-                <Inbox className="w-5 h-5 text-eco-400" />
+              <div className="p-2 rounded-md bg-brand-blue/20">
+                <Inbox className="w-5 h-5 text-brand-sage" />
               </div>
-              <ArrowRight className="w-4 h-4 text-zinc-600 group-hover:text-eco-400 transition-colors" />
+              <ArrowRight className="w-4 h-4 text-zinc-600 group-hover:text-brand-sage transition-colors" />
             </div>
             <div className="text-3xl font-bold text-white mb-1">
               {counts.unreadSubmissions}
@@ -78,17 +78,17 @@ export default function AdminOverviewPage() {
         </h2>
         <ul className="space-y-2 text-sm">
           <li>
-            <Link href="/admin/blog/new" className="text-eco-400 hover:text-eco-300">
+            <Link href="/admin/blog/new" className="text-brand-sage hover:text-brand-blue">
               → Create a new blog post
             </Link>
           </li>
           <li>
-            <Link href="/" className="text-eco-400 hover:text-eco-300">
+            <Link href="/" className="text-brand-sage hover:text-brand-blue">
               → View public site
             </Link>
           </li>
           <li>
-            <Link href="/admin/settings" className="text-eco-400 hover:text-eco-300">
+            <Link href="/admin/settings" className="text-brand-sage hover:text-brand-blue">
               → Update admin password
             </Link>
           </li>
