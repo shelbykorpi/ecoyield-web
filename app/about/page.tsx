@@ -2,16 +2,26 @@ import type { Metadata } from "next";
 import Navbar from "@/components/Navbar";
 import Footer from "@/components/Footer";
 import CTASection from "@/components/CTASection";
+import SchemaScript from "@/components/SchemaScript";
+import { breadcrumbGraph } from "@/lib/schema";
+import { FOUNDER } from "@/lib/site";
 
 export const metadata: Metadata = {
   title: "About",
   description:
-    "EcoYield.ai is modernizing poultry operations through autonomous AI, predictive intelligence, and blockchain-verified compliance.",
+    "EcoYield.ai is an infrastructure company founded by Shelby Korpi, building Trusted Intelligence Infrastructure for commercial poultry. A separate company from EcoYield.io.",
+  alternates: { canonical: "/about" },
 };
 
 export default function AboutPage() {
   return (
     <main className="relative bg-black">
+      <SchemaScript
+        data={breadcrumbGraph([
+          { name: "Home", path: "/" },
+          { name: "About", path: "/about" },
+        ])}
+      />
       <Navbar />
 
       <section className="pt-32 pb-20">
@@ -56,6 +66,18 @@ export default function AboutPage() {
             </p>
 
             <h2 className="text-2xl md:text-3xl font-bold text-eco-300 pt-4">
+              Founder
+            </h2>
+            <p>
+              EcoYield.ai was founded by{" "}
+              <span className="text-white font-medium">{FOUNDER.name}</span>,{" "}
+              {FOUNDER.jobTitle}. The company exists to make autonomous
+              intelligence in physical systems accountable by construction — the
+              principle behind SPAV Architecture and the category we call Trusted
+              Intelligence Infrastructure.
+            </p>
+
+            <h2 className="text-2xl md:text-3xl font-bold text-eco-300 pt-4">
               Looking ahead
             </h2>
             <p>
@@ -63,6 +85,15 @@ export default function AboutPage() {
               across cage-free, organic, and layer-hen facilities. If you
               operate at scale and want to be early, we want to talk.
             </p>
+
+            <div className="mt-6 rounded-xl border border-eco-900/40 bg-eco-900/10 p-5 text-base text-white/55">
+              <span className="text-eco-300 font-semibold">
+                A note on our name:
+              </span>{" "}
+              EcoYield.ai is a commercial poultry intelligence infrastructure
+              company founded by Shelby Korpi. We are a distinct and unrelated
+              company from EcoYield.io.
+            </div>
           </div>
         </div>
       </section>

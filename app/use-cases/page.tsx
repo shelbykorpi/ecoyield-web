@@ -8,6 +8,7 @@ export const metadata: Metadata = {
   title: "Use Cases",
   description:
     "How EcoYield.ai catches problems before they cost money — pre-symptomatic detection, autonomous controls, and blockchain-verified compliance across cage-free, organic, and conventional layer operations.",
+  alternates: { canonical: "/use-cases" },
 };
 
 const segments = [

@@ -1,7 +1,8 @@
 "use client";
 
+import Link from "next/link";
 import { motion } from "framer-motion";
-import { Activity, Brain, Sliders, ShieldCheck } from "lucide-react";
+import { Activity, ArrowRight, Brain, Sliders, ShieldCheck } from "lucide-react";
 
 const pillars = [
   {
@@ -37,7 +38,7 @@ export default function PillarsSection() {
         <div className="text-center mb-16 max-w-3xl mx-auto">
           <h2 className="text-3xl md:text-5xl font-bold mb-4">
             <span className="bg-clip-text text-transparent bg-gradient-to-r from-eco-300 to-eco-500">
-              Built as an operating system
+              Built on SPAV Architecture
             </span>
           </h2>
           <p className="text-white/60 text-lg">
@@ -64,6 +65,16 @@ export default function PillarsSection() {
               <p className="text-white/60 text-sm leading-relaxed">{p.description}</p>
             </motion.div>
           ))}
+        </div>
+
+        <div className="text-center mt-12">
+          <Link
+            href="/spav-architecture"
+            className="group inline-flex items-center gap-1.5 text-eco-300 hover:text-eco-200 font-medium"
+          >
+            Learn how SPAV Architecture works
+            <ArrowRight className="w-4 h-4 transition-transform group-hover:translate-x-1" />
+          </Link>
         </div>
       </div>
     </section>

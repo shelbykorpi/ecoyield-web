@@ -5,7 +5,9 @@ import { ArrowLeft } from "lucide-react";
 import { marked } from "marked";
 import Navbar from "@/components/Navbar";
 import Footer from "@/components/Footer";
+import SchemaScript from "@/components/SchemaScript";
 import { getBlogPostBySlug } from "@/lib/blog";
+import { articleGraph } from "@/lib/schema";
 
 export const dynamic = "force-dynamic";
 
@@ -20,6 +22,7 @@ export async function generateMetadata({
   return {
     title: post.title,
     description: post.subtitle ?? undefined,
+    alternates: { canonical: `/blog/${slug}` },
     openGraph: {
       title: post.title,
       description: post.subtitle ?? undefined,
@@ -42,6 +45,16 @@ export default async function BlogPostPage({
 
   return (
     <main className="relative bg-black">
+      <SchemaScript
+        data={articleGraph({
+          title: post.title,
+          description: post.subtitle,
+          slug: post.slug,
+          datePublished: post.date,
+          dateModified: post.updated_at,
+          image: post.cover_image,
+        })}
+      />
       <Navbar />
 
       <article className="pt-32 pb-24">

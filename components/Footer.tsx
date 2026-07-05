@@ -12,7 +12,7 @@ export default function Footer() {
 
       <div className="relative z-10 container mx-auto px-4 py-12">
         <div className="max-w-6xl mx-auto">
-          <div className="grid grid-cols-2 md:grid-cols-4 gap-8 mb-12">
+          <div className="grid grid-cols-2 md:grid-cols-5 gap-8 mb-12">
             <div className="col-span-2">
               <Link href="/" className="inline-block">
                 <span className="text-eco-400 font-semibold tracking-wider text-xl">
@@ -20,12 +20,26 @@ export default function Footer() {
                 </span>
               </Link>
               <p className="mt-3 text-white/50 max-w-sm text-sm">
-                The smart farm operating system for poultry. Sense, predict, optimize, verify.
+                Trusted Intelligence Infrastructure for commercial poultry.
+                Sense · Predict · Act · Verify.
               </p>
             </div>
             <div>
               <h4 className="text-eco-300 text-sm font-semibold tracking-widest mb-3">
-                PRODUCT
+                INTELLIGENCE
+              </h4>
+              <ul className="space-y-2 text-sm text-white/60">
+                <li><Link href="/spav-architecture" className="hover:text-eco-300 transition-colors">SPAV Architecture</Link></li>
+                <li><Link href="/intelligence-hub" className="hover:text-eco-300 transition-colors">Intelligence Hub</Link></li>
+                <li><Link href="/barn-intelligence" className="hover:text-eco-300 transition-colors">Barn Intelligence</Link></li>
+                <li><Link href="/commercial-poultry-ai" className="hover:text-eco-300 transition-colors">Commercial Poultry AI</Link></li>
+                <li><Link href="/ai-accountability" className="hover:text-eco-300 transition-colors">AI Accountability</Link></li>
+                <li><Link href="/trusted-intelligence-infrastructure" className="hover:text-eco-300 transition-colors">Trusted Intelligence Infrastructure</Link></li>
+              </ul>
+            </div>
+            <div>
+              <h4 className="text-eco-300 text-sm font-semibold tracking-widest mb-3">
+                PLATFORM
               </h4>
               <ul className="space-y-2 text-sm text-white/60">
                 <li><Link href="/platform" className="hover:text-eco-300 transition-colors">Platform</Link></li>

@@ -5,10 +5,11 @@ export function cn(...inputs: ClassValue[]) {
   return twMerge(clsx(inputs));
 }
 
-export const SITE_URL =
-  process.env.NEXT_PUBLIC_SITE_URL ?? "https://ecoyield.ai";
-
-export const SITE_NAME = "EcoYield.ai";
-export const SITE_TAGLINE = "The Smart Farm Operating System for Poultry";
-export const SITE_DESCRIPTION =
-  "EcoYield.ai is an AI-powered operating system for large-scale poultry operations. Sense, predict, optimize, and verify every facility — autonomously.";
+// Brand/entity facts live in a single source of truth (lib/site.ts).
+// Re-exported here for backwards compatibility with existing imports.
+export {
+  SITE_URL,
+  SITE_NAME,
+  SITE_TAGLINE,
+  SITE_DESCRIPTION,
+} from "./site";

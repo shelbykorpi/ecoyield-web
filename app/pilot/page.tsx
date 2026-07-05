@@ -8,6 +8,7 @@ export const metadata: Metadata = {
   title: "Pilot Program",
   description:
     "Apply to deploy EcoYield.ai at one of your facilities. 90-day pilot program for large-scale poultry operators.",
+  alternates: { canonical: "/pilot" },
 };
 
 const phases = [

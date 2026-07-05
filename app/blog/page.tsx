@@ -9,6 +9,7 @@ export const metadata: Metadata = {
   title: "Blog",
   description:
     "Notes from the EcoYield.ai team — pre-symptomatic detection, autonomous controls, blockchain audit trails, and lessons from the field.",
+  alternates: { canonical: "/blog" },
 };
 
 export const dynamic = "force-dynamic";

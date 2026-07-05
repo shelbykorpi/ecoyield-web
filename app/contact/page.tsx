@@ -8,6 +8,7 @@ export const metadata: Metadata = {
   title: "Contact",
   description:
     "Get in touch with the EcoYield.ai team. Pilot inquiries, partnerships, press.",
+  alternates: { canonical: "/contact" },
 };
 
 export default function ContactPage() {

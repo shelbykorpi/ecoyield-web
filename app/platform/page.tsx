@@ -5,11 +5,15 @@ import Footer from "@/components/Footer";
 import PillarsSection from "@/components/PillarsSection";
 import CTASection from "@/components/CTASection";
 import FAQSection from "@/components/FAQSection";
+import SchemaScript from "@/components/SchemaScript";
+import { breadcrumbGraph, faqGraph } from "@/lib/schema";
+import { platformFaqs } from "@/lib/faqs";
 
 export const metadata: Metadata = {
-  title: "Platform",
+  title: "Platform — The Intelligence Hub",
   description:
-    "EcoYield.ai is a unified operating system for large-scale poultry. Sensors, AI, autonomous controls, and blockchain verification — one platform.",
+    "The EcoYield.ai Intelligence Hub unifies sensing, prediction, autonomous control, and verification for large-scale poultry — one system of record built on SPAV Architecture.",
+  alternates: { canonical: "/platform" },
 };
 
 const capabilities = [
@@ -61,6 +65,15 @@ const operationTypes = [
 export default function PlatformPage() {
   return (
     <main className="relative bg-black">
+      <SchemaScript
+        data={[
+          faqGraph(platformFaqs),
+          breadcrumbGraph([
+            { name: "Home", path: "/" },
+            { name: "Platform", path: "/platform" },
+          ]),
+        ]}
+      />
       <Navbar />
 
       <section className="pt-32 pb-20">

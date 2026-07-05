@@ -8,6 +8,7 @@ export const metadata: Metadata = {
   title: "Security & Compliance",
   description:
     "How EcoYield.ai handles your data: edge-first architecture, encryption in transit and at rest, blockchain-anchored audit trails on Polygon, and built-in support for USDA, FSMA, and welfare certifications.",
+  alternates: { canonical: "/security" },
 };
 
 const principles = [

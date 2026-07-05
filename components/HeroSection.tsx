@@ -15,7 +15,7 @@ export default function HeroSection() {
         >
           <span className="inline-flex items-center px-4 py-1.5 rounded-full bg-eco-500/10 text-eco-300 text-xs md:text-sm mb-8 border border-eco-500/20">
             <Sparkles className="w-3.5 h-3.5 mr-2" />
-            The Smart Farm Operating System
+            Trusted Intelligence Infrastructure for Poultry
           </span>
         </motion.div>
 

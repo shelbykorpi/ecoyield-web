@@ -3,7 +3,14 @@ import { Geist, Geist_Mono } from "next/font/google";
 import "./globals.css";
 import GoogleAnalytics from "@/components/GoogleAnalytics";
 import JsonLd from "@/components/JsonLd";
-import { SITE_DESCRIPTION, SITE_NAME, SITE_TAGLINE, SITE_URL } from "@/lib/utils";
+import {
+  KEYWORDS,
+  SITE_DESCRIPTION,
+  SITE_NAME,
+  SITE_TAGLINE,
+  SITE_URL,
+  SOCIAL,
+} from "@/lib/site";
 
 const geistSans = Geist({ variable: "--font-geist-sans", subsets: ["latin"] });
 const geistMono = Geist_Mono({ variable: "--font-geist-mono", subsets: ["latin"] });
@@ -15,18 +22,13 @@ export const metadata: Metadata = {
     template: `%s — ${SITE_NAME}`,
   },
   description: SITE_DESCRIPTION,
-  keywords: [
-    "smart farming",
-    "poultry",
-    "AI",
-    "agriculture",
-    "blockchain",
-    "operating system",
-    "autonomous",
-    "compliance",
-    "ESG",
-  ],
-  authors: [{ name: "EcoYield.ai" }],
+  keywords: KEYWORDS,
+  applicationName: SITE_NAME,
+  category: "technology",
+  authors: [{ name: "EcoYield.ai", url: SITE_URL }],
+  creator: "EcoYield.ai",
+  publisher: "EcoYield.ai",
+  alternates: { canonical: "/" },
   openGraph: {
     title: `${SITE_NAME} — ${SITE_TAGLINE}`,
     description: SITE_DESCRIPTION,
@@ -39,10 +41,21 @@ export const metadata: Metadata = {
     card: "summary_large_image",
     title: `${SITE_NAME} — ${SITE_TAGLINE}`,
     description: SITE_DESCRIPTION,
-    creator: "@ecoyieldai",
+    site: SOCIAL.xHandle,
+    creator: SOCIAL.xHandle,
   },
-  robots: { index: true, follow: true },
-  icons: { icon: "/favicon.ico" },
+  robots: {
+    index: true,
+    follow: true,
+    googleBot: {
+      index: true,
+      follow: true,
+      "max-image-preview": "large",
+      "max-snippet": -1,
+      "max-video-preview": -1,
+    },
+  },
+  formatDetection: { telephone: false },
 };
 
 export default function RootLayout({ children }: { children: React.ReactNode }) {
